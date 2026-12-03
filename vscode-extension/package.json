@@ -1,0 +1,73 @@
+{
+  "name": "petenna-ide-pets",
+  "displayName": "Petenna Pets — 高清真宠编程伴侣",
+  "description": "Photorealistic coding pets (Corgi, Bichon, Persian Cat, Sheltie, Orange Cat) in your Cursor / VS Code / Windsurf sidebar. Reacts to your coding, tracks your cursor, and supports importing your own custom pet created at petenna.com.",
+  "version": "0.1.0",
+  "publisher": "petenna",
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://www.petenna.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/walterlion-a11y/petenna-ide-pets"
+  },
+  "keywords": [
+    "pet",
+    "pets",
+    "cursor",
+    "companion",
+    "corgi",
+    "cat",
+    "dog",
+    "desktop pet",
+    "petenna",
+    "桌宠"
+  ],
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onView:petenna.petView",
+    "onCommand:petenna.openCustomize",
+    "onCommand:petenna.importCustomPet"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "petenna-pets",
+          "title": "Petenna Pets",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "petenna-pets": [
+        {
+          "type": "webview",
+          "id": "petenna.petView",
+          "name": "Petenna 萌宠"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "petenna.openCustomize",
+        "title": "Petenna: Turn Your Real Pet Into a Coding Pet (petenna.com)"
+      },
+      {
+        "command": "petenna.importCustomPet",
+        "title": "Petenna: Import Custom Pet (spritesheet.webp)"
+      },
+      {
+        "command": "petenna.refreshPets",
+        "title": "Petenna: Refresh Pets (including ~/.codex/pets)"
+      }
+    ]
+  }
+}

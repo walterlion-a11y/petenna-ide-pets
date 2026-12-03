@@ -1,0 +1,18 @@
+{
+  "name": "petenna-pet",
+  "displayName": "Petenna 萌宠伴侣",
+  "description": "Photorealistic coding pet companion in Antigravity's side pane (Corgi, Bichon, Persian Cat, Sheltie, Orange Cat). Tracks your cursor, reacts to coding tasks, and supports custom pets made from your real pet photo at petenna.com.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Petenna",
+    "url": "https://www.petenna.com"
+  },
+  "homepage": "https://www.petenna.com",
+  "repository": "https://github.com/walterlion-a11y/petenna-ide-pets",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "打开佩缇宝宝侧边栏宠物，切换成柯基陪我写代码",
+    "让我的 Petenna 宠物跳起来庆祝一下",
+    "看看我本地有哪些 Petenna 宠物可以切换"
+  ]
+}

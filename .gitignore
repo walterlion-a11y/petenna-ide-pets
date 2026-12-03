@@ -1,0 +1,8 @@
+node_modules/
+antigravity-plugin/node_modules/
+vscode-extension/pets/
+antigravity-plugin/pets/
+*.vsix
+*.zip
+.DS_Store
+Thumbs.db
